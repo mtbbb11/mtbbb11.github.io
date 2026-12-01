@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f5f1e8" />
-    <title>Olá, Danilo</title>
+    <title>Olá, Matheus</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body class="m-0 min-h-screen min-w-[320px] bg-[#f5f1e8] font-sans text-[#20251f]">
@@ -20,7 +20,7 @@
             <section>
               <p class="mb-[5px] font-serif text-[clamp(20px,3vw,27px)] text-[#74796e] italic">Olá, eu sou</p>
               <h1 class="m-0 block max-w-full wrap-anywhere font-serif text-[clamp(48px,10vw,100px)] leading-[0.98] font-medium tracking-[-0.075em] text-[#465236]">
-                Danilo Pinotti
+                Matheus Beraldo
               </h1>
               <p class="mt-[27px] max-w-[390px] text-base leading-[1.75] text-[#63695e]">Bem-vindo à minha página. Que bom ter você por aqui.</p>
             </section>
